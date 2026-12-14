@@ -1,4 +1,4 @@
-TEST_DOCKER_IMAGE = quay.io/3scale/soyuz:v0.3.0-ci
+TEST_DOCKER_IMAGE = quay.io/3scale-sre/soyuz@sha256:f94ac0aaee1b6627f9d71b097d460f9631f2f3bf36b9b95e9d95322db0b1073a
 TEST_DOCKER_RUN = docker run -ti --rm -w /src -v $(PWD):/src $(TEST_DOCKER_IMAGE)
 
 help: ## Print this help
